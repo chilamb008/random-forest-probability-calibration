@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated experimental outputs (retain selected, verified outputs explicitly if desired)
+results_*.json
+summary.json
+control_summary.json
+fig_ece.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
